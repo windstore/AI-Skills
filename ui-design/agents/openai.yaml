@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI 设计与验收"
+  short_description: "为 Web、移动端和桌面应用设计界面、实现交互并检查实际视觉效果"
+  default_prompt: "使用 $ui-design 检查当前页面的信息层级和关键操作，先给出有依据的改进建议，暂不改代码。"
